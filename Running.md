@@ -13,6 +13,7 @@ and press enter
 3. Run
 ```
 cd "PATH\TO\MAIN.PY"
+```
 
 4. Run
 ```
