@@ -6,6 +6,8 @@ Spam next
 
 Mac OS X / Linux:
 
+```
+
 if installed == true:
 
     
@@ -18,3 +20,5 @@ elif installed == false:
 else:
 
  print("Look ma! I can error handle!") #Pls report error to *REDACTED*
+
+```
