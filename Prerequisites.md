@@ -14,6 +14,6 @@ A copy of main.py
 
 Linux:
 
-[Python 2.7](https://python.org)
+[Python 2.7](https://python.org) (god help you if it isn't installed)
 
 A copy of main.py
