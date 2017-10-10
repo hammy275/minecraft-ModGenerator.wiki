@@ -10,7 +10,6 @@ Mac OS X / Linux:
 
 if installed == true:
 
-    
 print("Already installed") #Hopefully this is your output... I\'m pretty sure all of OSX/Linux requires Python to function
 
 elif installed == false:
